@@ -1,6 +1,6 @@
 # Bitwarden Password Analyzer
 
-> This is a complete rewrite that just contains an HTML file and uses JavaScript for removing the duplicates. For the old version see the branch [html-generator-python](https://github.com/elias123tre/bitwarden_find_duplicates/tree/html-generator-python).
+> This is a complete rewrite that just contains an HTML file and uses JavaScript for removing the duplicates. For the old version see the branch [html-generator-python](https://github.com/eliasfloreteng/bitwarden_find_duplicates/tree/html-generator-python).
 
 Find duplicate logins based on domain, from Bitwarden export.
 Always read through webpages and scripts before you open them as you are handling sensitive information.
@@ -31,7 +31,7 @@ Always read through webpages and scripts before you open them as you are handlin
 
 0. Export your Bitwarden vault under *Tools -> Export Vault* to a `.json` file (**NOT** the encrypted one).
 
-1. Go to https://elias123tre.github.io/bitwarden_find_duplicates/ (hosted on GitHub Pages, mirrors the exact [`index.html`](https://github.com/elias123tre/bitwarden_find_duplicates/blob/main/index.html) file in this repository's main branch).
+1. Go to https://eliasfloreteng.github.io/bitwarden_find_duplicates/ (hosted on GitHub Pages, mirrors the exact [`index.html`](https://github.com/eliasfloreteng/bitwarden_find_duplicates/blob/main/index.html) file in this repository's main branch).
 
 3. Do steps **3-8** from the instructions above.
 
